@@ -41,7 +41,4 @@ yarn-error.log*
 next-env.d.ts
 
 # personal assets — keep local, don't push to GitHub
-/public/*.pdf
-/public/*.jpg
-/public/*.png
 /public/*.webp
