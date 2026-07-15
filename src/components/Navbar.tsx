@@ -70,7 +70,7 @@ export default function Navbar() {
             {/* Rotating conic-gradient layer */}
             <div className="logo-spin-border absolute inset-0 rounded-full" />
             {/* Image sits on top with a 2px gap (acts as the border gap) */}
-            <div className="absolute inset-[2px] rounded-full overflow-hidden bg-[#0d1117]">
+            <div className="absolute inset-0.5 rounded-full overflow-hidden bg-[#0d1117]">
               <Image
                 src="/logo.jpeg"
                 alt="Arpan Mandal"
